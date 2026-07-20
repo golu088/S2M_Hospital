@@ -1,0 +1,186 @@
+.footerContainer {
+  background-color: #0b4c7d;
+  color: #ffffff;
+  padding: 70px 45px 35px;
+  position: relative;
+}
+
+.footerGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1.4fr;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+/* COLUMN 1: BRAND */
+.brandCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.logoBox {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 18px;
+  text-decoration: none;
+}
+
+.footerLogoImg {
+  max-height: 55px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.brandTagline {
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin-bottom: 22px;
+  max-width: 280px;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.socialCircle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.socialCircle:hover {
+  background: #ad005a;
+  transform: translateY(-3px);
+}
+
+/* COLUMNS 2 & 3: LINKS */
+.colTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 22px;
+  position: relative;
+}
+
+.linkList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.linkItem a {
+  color: rgba(255, 255, 255, 0.88);
+  text-decoration: none;
+  font-size: 14.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.linkItem a:hover {
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+.arrowIcon {
+  font-size: 12px;
+  color: #ad005a;
+}
+
+/* COLUMN 4: CONTACT INFO */
+.contactList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contactItem {
+  display: flex;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.contactIcon {
+  color: #ffffff;
+  font-size: 16px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* BOTTOM COPYRIGHT STRIP WITH LARGER WHITECOATS LOGO */
+.bottomStrip {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding-top: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+}
+
+.copyrightText {
+  font-size: 14.5px;
+  color: rgba(255, 255, 255, 0.92);
+  margin: 0;
+}
+
+.poweredByBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.poweredByText {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.whitecoatsLogoImg {
+  height: 52px !important;
+  width: auto !important;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+.whitecoatsLogoImg:hover {
+  transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .footerGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 650px) {
+  .footerContainer {
+    padding: 50px 20px 24px;
+  }
+  .footerGrid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}

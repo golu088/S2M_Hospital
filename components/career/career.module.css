@@ -1,0 +1,351 @@
+.careerContainer {
+  width: 100%;
+  background-color: #f4f8f5;
+  min-height: 100vh;
+}
+
+/* HERO BANNER MATCHING SCREENSHOT 1 */
+.heroBanner {
+  background: linear-gradient(135deg, #114b37 0%, #1a634a 60%, #0d3829 100%);
+  color: #ffffff;
+  padding: 85px 45px 95px;
+  position: relative;
+}
+
+.heroContent {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hospitalTag {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #6ee7b7;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  display: inline-block;
+}
+
+.heroTitle {
+  font-size: 46px;
+  font-weight: 800;
+  font-family: Georgia, serif, sans-serif;
+  line-height: 1.15;
+  color: #ffffff;
+  margin-bottom: 20px;
+  max-width: 700px;
+}
+
+.heroSubtitle {
+  font-size: 17px;
+  line-height: 1.6;
+  opacity: 0.9;
+  max-width: 620px;
+}
+
+/* OPEN POSITIONS SECTION MATCHING SCREENSHOT 1 */
+.openingsSection {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 80px 30px 95px;
+  text-align: center;
+}
+
+.sectionTag {
+  font-size: 13px;
+  font-weight: 800;
+  color: #1e6b4d;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  display: inline-block;
+}
+
+.mainTitle {
+  font-size: 38px;
+  font-weight: 800;
+  color: #0d281e;
+  margin-bottom: 55px;
+  letter-spacing: -0.5px;
+}
+
+.jobsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.jobCard {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 30px 24px 34px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.jobCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(30, 107, 77, 0.12);
+}
+
+.cardHeaderRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.jobTitle {
+  font-size: 21px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.openBadge {
+  background: #4cd911;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.deptText {
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.detailsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.detailRow {
+  display: flex;
+  gap: 12px;
+}
+
+.detailLabel {
+  font-weight: 700;
+  color: #0f172a;
+  min-width: 90px;
+}
+
+.detailValue {
+  color: #475569;
+}
+
+.jobDesc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #475569;
+  margin-bottom: 28px;
+  flex-grow: 1;
+}
+
+.applyBtn {
+  width: 100%;
+  background: #1e6b4d;
+  color: #ffffff;
+  border: none;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.25s ease;
+  text-decoration: none;
+  display: block;
+}
+
+.applyBtn:hover {
+  background: #154e38;
+}
+
+/* APPLICATION FORM BANNER MATCHING SCREENSHOT 2 */
+.formBanner {
+  background: linear-gradient(135deg, #0d3829 0%, #165640 60%, #114231 100%);
+  color: #ffffff;
+  padding: 90px 45px;
+}
+
+.formBannerContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.formLeft {
+  display: flex;
+  flex-direction: column;
+}
+
+.applyNowTag {
+  font-size: 13px;
+  font-weight: 800;
+  color: #6ee7b7;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.formLeftTitle {
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.formLeftSubtitle {
+  font-size: 16px;
+  line-height: 1.65;
+  opacity: 0.9;
+  margin-bottom: 32px;
+}
+
+.contactsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.contactBadge {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 30px;
+  padding: 10px 22px;
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 700;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.contactBadge:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* WHITE FORM CARD MATCHING SCREENSHOT 2 */
+.formCard {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 38px 34px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+  color: #0f172a;
+}
+
+.formGridTwoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 16px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.formLabel {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #334155;
+}
+
+.inputField,
+.selectField,
+.textareaField {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #1e293b;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s ease;
+  font-family: inherit;
+}
+
+.inputField:focus,
+.selectField:focus,
+.textareaField:focus {
+  border-color: #1e6b4d;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(30, 107, 77, 0.15);
+}
+
+.textareaField {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.submitBtn {
+  width: 100%;
+  background: #1e6b4d;
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.25s ease;
+  margin-top: 6px;
+}
+
+.submitBtn:hover {
+  background: #154e38;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .jobsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+  .formBannerContent {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 650px) {
+  .jobsGrid {
+    grid-template-columns: 1fr;
+  }
+  .heroTitle {
+    font-size: 32px;
+  }
+  .formLeftTitle {
+    font-size: 28px;
+  }
+  .formCard {
+    padding: 24px 18px;
+  }
+  .formGridTwoCol {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

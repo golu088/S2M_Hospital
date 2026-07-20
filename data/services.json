@@ -1,0 +1,20 @@
+[
+  {
+    "id": "mother-care",
+    "title": "Mother Care Services",
+    "desc": "Comprehensive gynecology, maternity, infertility, and pregnancy care ensuring safe deliveries, advanced treatments, and women's health.",
+    "image": "/service/Gynaecologist-Srijan-eye-mother-Gorakhpur.webp"
+  },
+  {
+    "id": "eye-care",
+    "title": "Eye Care Services",
+    "desc": "Expert eye care including cataract, glaucoma, retina, corneal diseases, surgeries, and advanced diagnostic facilities.",
+    "image": "/service/Eye-Care-Services.webp"
+  },
+  {
+    "id": "general-surgery",
+    "title": "General Surgery Services",
+    "desc": "Specialized surgical treatments including laparoscopic, hernia, gallbladder, appendectomy, breast, and emergency procedures with precision.",
+    "image": "/service/General-Surgery-Services.webp"
+  }
+]

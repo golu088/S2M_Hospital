@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "title": "Reception",
+    "image": "/Gallery/Reception.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Patient Treatment",
+    "image": "/Gallery/patient treatment.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Private Ward",
+    "image": "/Gallery/private ward.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Ayushman Department",
+    "image": "/Gallery/Ayushman Department.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Conference Hall",
+    "image": "/Gallery/conference Hall.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Srijan Care Hospital Operation Theatre",
+    "image": "/Gallery/srijan Care Hospital Operation Theatre.jpg"
+  }
+]

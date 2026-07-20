@@ -1,0 +1,277 @@
+.aboutContainer {
+  width: 100%;
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+/* HERO BANNER FOR ABOUT PAGE */
+.heroBanner {
+  background: linear-gradient(135deg, #0b4c7d 0%, #005b96 60%, #ad005a 100%);
+  color: #ffffff;
+  padding: 70px 45px 80px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.heroBanner::after {
+  content: "";
+  position: absolute;
+  bottom: -30px;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: #f8fafc;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+}
+
+.heroTag {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.heroTitle {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 14px;
+  letter-spacing: -0.5px;
+}
+
+.heroSubtitle {
+  font-size: 18px;
+  max-width: 680px;
+  margin: 0 auto;
+  opacity: 0.92;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+/* ABOUT SECTION WITH SKY BLUE WAVE BACKGROUND */
+.aboutSection {
+  background-color: #a3c5d9;
+  position: relative;
+  padding-top: 110px;
+  padding-bottom: 90px;
+  margin-top: 45px;
+}
+
+.waveTop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.waveTop svg {
+  position: relative;
+  display: block;
+  width: calc(100% + 1.3px);
+  height: 95px;
+}
+
+.aboutGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 45px 0;
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.imageWrapper {
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 14px 35px rgba(11, 76, 125, 0.25);
+  border: 3px solid #ffffff;
+  background: #ffffff;
+}
+
+.buildingImg {
+  width: 100%;
+  height: 490px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.imageWrapper:hover .buildingImg {
+  transform: scale(1.02);
+}
+
+.aboutTextContent {
+  color: #1e293b;
+}
+
+.aboutTitle {
+  font-size: 38px;
+  font-weight: 800;
+  color: #0b4c7d;
+  margin-bottom: 22px;
+  line-height: 1.2;
+}
+
+.highlightText {
+  color: #ad005a;
+}
+
+.aboutParagraph {
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: #1e293b;
+  margin-bottom: 18px;
+}
+
+.aboutParagraph strong {
+  color: #000000;
+  font-weight: 700;
+}
+
+.quoteHighlight {
+  font-style: italic;
+  font-weight: 600;
+  color: #0b4c7d;
+  background: rgba(255, 255, 255, 0.45);
+  border-left: 4px solid #ad005a;
+  padding: 14px 20px;
+  border-radius: 0 8px 8px 0;
+  margin-top: 22px;
+  margin-bottom: 24px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.knowMoreBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ad005a;
+  color: #ffffff;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(173, 0, 90, 0.35);
+  transition: all 0.25s ease;
+  border: none;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.knowMoreBtn:hover {
+  background-color: #8e004a;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(173, 0, 90, 0.45);
+}
+
+/* MISSION VISION & VALUES SECTION STYLES */
+.mvSection {
+  background: linear-gradient(135deg, #fdf2f8 0%, #fff0f5 50%, #ffffff 100%);
+  padding: 80px 45px 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.mvGrid {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  position: relative;
+  z-index: 2;
+}
+
+.mvCard {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 45px 32px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.mvCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 40px rgba(173, 0, 90, 0.14);
+  border-color: rgba(173, 0, 90, 0.2);
+}
+
+.mvIconWrapper {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: rgba(11, 76, 125, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  color: #0b4c7d;
+  transition: background 0.3s ease;
+}
+
+.mvCard:hover .mvIconWrapper {
+  background: rgba(173, 0, 90, 0.1);
+  color: #ad005a;
+}
+
+.mvTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ad005a;
+  margin-bottom: 14px;
+}
+
+.mvDesc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #475569;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .aboutGrid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 20px;
+  }
+
+  .mvGrid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .buildingImg {
+    height: 380px;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroTitle {
+    font-size: 30px;
+  }
+  .aboutTitle {
+    font-size: 28px;
+  }
+  .mvSection {
+    padding: 50px 20px 70px;
+  }
+}

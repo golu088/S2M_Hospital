@@ -1,0 +1,78 @@
+.empanelledSection {
+  padding: 60px 45px 50px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.mainTitle {
+  font-size: 30px;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 40px;
+  letter-spacing: -0.3px;
+}
+
+.logosRow {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 45px;
+}
+
+.logoItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 15px;
+  transition: transform 0.25s ease;
+}
+
+.logoItem:hover {
+  transform: scale(1.06);
+}
+
+.partnerImg {
+  max-height: 65px;
+  width: auto;
+  object-fit: contain;
+}
+
+.dotsRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 40px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #cbd5e1;
+  transition: all 0.2s ease;
+}
+
+.activeDot {
+  background: #000000;
+  width: 7px;
+  height: 7px;
+}
+
+@media (max-width: 768px) {
+  .empanelledSection {
+    padding: 40px 20px 35px;
+  }
+  .mainTitle {
+    font-size: 24px;
+  }
+  .logosRow {
+    gap: 25px;
+  }
+  .partnerImg {
+    max-height: 50px;
+  }
+}

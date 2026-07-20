@@ -1,0 +1,57 @@
+.helpBanner {
+  background: linear-gradient(135deg, #0b4c7d 0%, #005b96 60%, #004070 100%);
+  color: #ffffff;
+  padding: 65px 45px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.helpContent {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.helpTitle {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 12px;
+  letter-spacing: -0.5px;
+}
+
+.helpSubtitle {
+  font-size: 16px;
+  opacity: 0.92;
+  margin-bottom: 28px;
+  font-weight: 500;
+}
+
+.appointmentBtn {
+  background-color: #ffffff;
+  color: #ad005a;
+  border: none;
+  padding: 14px 34px;
+  font-size: 15.5px;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
+}
+
+.appointmentBtn:hover {
+  background-color: #fce4ec;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+  .helpBanner {
+    padding: 45px 20px;
+  }
+  .helpTitle {
+    font-size: 24px;
+  }
+}

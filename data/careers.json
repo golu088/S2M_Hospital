@@ -1,0 +1,32 @@
+[
+  {
+    "id": "staff-nurse",
+    "title": "Staff Nurse",
+    "department": "Nursing",
+    "status": "Open",
+    "type": "Full-time",
+    "experience": "1+ year preferred",
+    "description": "Patient care, vitals monitoring, ward coordination, medicine assistance, and family communication.",
+    "emailSubject": "Application for Staff Nurse Position"
+  },
+  {
+    "id": "reception-executive",
+    "title": "Reception Executive",
+    "department": "Front Office",
+    "status": "Open",
+    "type": "Full-time",
+    "experience": "Hospital front desk experience preferred",
+    "description": "Patient registration, appointment coordination, phone handling, billing support, and visitor guidance.",
+    "emailSubject": "Application for Reception Executive Position"
+  },
+  {
+    "id": "lab-technician",
+    "title": "Lab Technician",
+    "department": "Diagnostics",
+    "status": "Open",
+    "type": "Full-time",
+    "experience": "Relevant qualification required",
+    "description": "Sample handling, test coordination, report support, equipment care, and diagnostic workflow assistance.",
+    "emailSubject": "Application for Lab Technician Position"
+  }
+]

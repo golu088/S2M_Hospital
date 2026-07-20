@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1",
+    "name": "SBI General Insurance",
+    "image": "/images/sbigeneral.png"
+  },
+  {
+    "id": "2",
+    "name": "Chola MS General Insurance",
+    "image": "/images/cholams.png"
+  },
+  {
+    "id": "3",
+    "name": "Niva Bupa Health Insurance",
+    "image": "/images/nivabupa.png"
+  },
+  {
+    "id": "4",
+    "name": "Pandit Deendayal Upadhyay State Health",
+    "image": "/images/safeway.png"
+  },
+  {
+    "id": "5",
+    "name": "Future Generali Insurance",
+    "image": "/images/futuregenrali.png"
+  }
+]

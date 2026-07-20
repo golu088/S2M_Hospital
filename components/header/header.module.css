@@ -1,0 +1,184 @@
+.topbar {
+  height: 55px;
+  background: #0b4c7d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 45px;
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.leftSection {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.infoItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.rightSection {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.socialBadge {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+  padding: 2px 6px;
+}
+
+.socialBadge:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+/* NAVBAR MAIN */
+.navbar {
+  height: 85px;
+  background: #ffffff;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 35px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* BRAND LOGO FIT & CONTAINER */
+.logoContainer {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  max-height: 65px;
+  max-width: 180px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.logoImage {
+  max-height: 60px !important;
+  width: auto !important;
+  object-fit: contain;
+}
+
+/* NAV LINKS FIT */
+.navLinks {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+}
+
+.navLink {
+  text-decoration: none;
+  color: #0b4c7d;
+  font-weight: 700;
+  font-size: 14.5px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navLink:hover {
+  color: #ad005a;
+  background-color: rgba(173, 0, 90, 0.05);
+}
+
+.activeLink {
+  background-color: #ad005a !important;
+  color: #ffffff !important;
+  border-radius: 10px;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(173, 0, 90, 0.25);
+}
+
+.activeLink:hover {
+  background-color: #90004a !important;
+  color: #ffffff !important;
+}
+
+.dropdownIcon {
+  margin-left: 2px;
+  transition: transform 0.2s ease;
+}
+
+.navLink:hover .dropdownIcon {
+  transform: translateY(2px);
+}
+
+/* BOOK APPOINTMENT CTA */
+.navCta {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.appointmentBtn {
+  background: #ad005a;
+  color: #ffffff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 13.5px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+  box-shadow: 0 4px 14px rgba(173, 0, 90, 0.3);
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.appointmentBtn:hover {
+  background: #8e004a;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(173, 0, 90, 0.4);
+}
+
+.appointmentBtn:active {
+  transform: translateY(0);
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 1200px) {
+  .navLink {
+    padding: 6px 9px;
+    font-size: 13.5px;
+  }
+  .navbar {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 992px) {
+  .topbar,
+  .navbar {
+    padding: 0 16px;
+  }
+
+  .navLinks {
+    display: none;
+  }
+}
