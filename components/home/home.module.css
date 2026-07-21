@@ -1,15 +1,21 @@
 /* HERO SECTION STYLES WITH SLIDER BACKGROUND */
-.heroContainer {
+.heroWrapper {
+  width: 100%;
+  position: relative;
+  background-color: #ffffff;
+}
+
+.heroBannerBox {
   position: relative;
   width: 100%;
-  min-height: 520px;
+  min-height: 500px;
   background-size: cover;
   background-position: center right;
   background-repeat: no-repeat;
   padding: 90px 60px 140px;
   display: flex;
   align-items: center;
-  overflow: visible;
+  overflow: hidden;
   transition: background-image 0.6s ease-in-out;
 }
 
@@ -109,23 +115,50 @@
   transform: translateY(-50%) scale(1.08);
 }
 
-/* FEATURE CARDS BOTTOM ROW MATCHING SCREENSHOT EXACTLY */
-.featureStrip {
+/* PAGINATION DOTS */
+.paginationDots {
   position: absolute;
-  bottom: -45px;
-  left: 45px;
-  right: 45px;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 5;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.activeDot {
+  background: #ffffff;
+  width: 10px;
+  height: 10px;
+}
+
+/* FEATURE CARDS STRIP */
+.featureStripContainer {
   max-width: 1200px;
-  margin: 0 auto;
+  margin: -45px auto 0;
+  padding: 0 45px;
+  position: relative;
+  z-index: 10;
+}
+
+.featureStrip {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 18px;
-  z-index: 10;
 }
 
 .featureCard {
   background: #ffffff;
-  /* Top-right corner is sharp (0), other 3 corners are 22px rounded */
   border-radius: 22px 0px 22px 22px;
   border: 2px solid #085a96;
   padding: 16px 18px;
@@ -174,27 +207,139 @@
 @media (max-width: 1100px) {
   .featureStrip {
     grid-template-columns: repeat(2, 1fr);
-    bottom: -95px;
+  }
+  .featureStripContainer {
+    margin-top: -60px;
   }
 }
 
 @media (max-width: 768px) {
-  .heroContainer {
-    padding: 60px 24px 120px;
+  .heroBannerBox {
+    padding: 32px 16px 45px;
+    height: 390px;
+    min-height: 390px;
+    align-items: center;
+    background-position: 85% center;
+    background-size: cover;
+  }
+
+  .heroOverlay {
+    background: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.58) 0%,
+      rgba(0, 0, 0, 0.35) 55%,
+      rgba(0, 0, 0, 0.05) 100%
+    );
+  }
+
+  .heroContent {
+    max-width: 65%;
+    z-index: 2;
   }
 
   .heroTitle {
-    font-size: 32px;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 10px;
   }
 
   .heroSubtitle {
-    font-size: 15px;
+    font-size: 13px;
+    line-height: 1.4;
+    margin-bottom: 18px;
+    opacity: 0.95;
+  }
+
+  .heroBtn {
+    font-size: 13.5px;
+    padding: 9px 20px;
+    width: auto;
+    display: inline-block;
+  }
+
+  .arrowLeft,
+  .arrowRight {
+    width: 34px;
+    height: 34px;
+    font-size: 14px;
+    top: 50%;
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .arrowLeft {
+    left: 8px;
+  }
+
+  .arrowRight {
+    right: 8px;
+  }
+
+  .paginationDots {
+    bottom: 12px;
+  }
+
+  .featureStripContainer {
+    margin-top: 0;
+    padding: 24px 16px 35px;
+    background: #ffffff;
   }
 
   .featureStrip {
-    grid-template-columns: 1fr;
-    left: 20px;
-    right: 20px;
-    bottom: -190px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 100%;
+  }
+
+  .featureCard {
+    border-radius: 20px;
+    border: 2px solid #085a96;
+    padding: 14px 20px;
+    min-height: 65px;
+    justify-content: flex-start;
+    gap: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  }
+
+  .cardTitleWrapper {
+    flex-direction: row;
+    gap: 5px;
+    flex-wrap: wrap;
+    text-align: left;
+  }
+
+  .cardTitleLine1,
+  .cardTitleLine2 {
+    font-size: 15px;
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroBannerBox {
+    padding: 28px 14px 40px;
+    height: 370px;
+    min-height: 370px;
+    background-position: 88% center;
+  }
+
+  .heroContent {
+    max-width: 65%;
+  }
+
+  .heroTitle {
+    font-size: 20px;
+  }
+
+  .heroSubtitle {
+    font-size: 12px;
+    margin-bottom: 14px;
+  }
+
+  .heroBtn {
+    padding: 8px 16px;
+    font-size: 12.5px;
   }
 }

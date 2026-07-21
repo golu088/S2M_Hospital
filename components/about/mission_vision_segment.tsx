@@ -1,6 +1,6 @@
 import styles from "./about.module.css";
 
-export default function MissionVisionSection() {
+export default function MissionVisionSegment() {
   const items = [
     {
       title: "Vision",

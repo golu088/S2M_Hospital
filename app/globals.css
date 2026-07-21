@@ -13,3 +13,10 @@ body {
   color: #1e293b;
   overflow-x: hidden;
 }
+
+/* Hide Next.js Dev Badge Indicator */
+nextjs-portal,
+[data-nextjs-toast],
+[data-nextjs-dialog-overlay] {
+  display: none !important;
+}

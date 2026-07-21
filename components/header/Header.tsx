@@ -1,11 +1,11 @@
-import TopBar from "./topbar";
-import Navbar from "./Navbar";
+import TopBarSegment from "./topbar_segment";
+import NavbarSegment from "./navbar_segment";
 
 export default function Header() {
   return (
     <header>
-      <TopBar />
-      <Navbar />
+      <TopBarSegment />
+      <NavbarSegment />
     </header>
   );
 }

@@ -319,11 +319,20 @@
   background: #154e38;
 }
 
-/* RESPONSIVE */
+/* RESPONSIVE DESIGN - LAPTOP, TABLET & MOBILE */
 @media (max-width: 1024px) {
+  .heroBanner {
+    padding: 65px 30px 75px;
+  }
+  .openingsSection {
+    padding: 60px 24px 75px;
+  }
   .jobsGrid {
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
+  }
+  .formBanner {
+    padding: 70px 30px;
   }
   .formBannerContent {
     grid-template-columns: 1fr;
@@ -331,21 +340,66 @@
   }
 }
 
-@media (max-width: 650px) {
-  .jobsGrid {
-    grid-template-columns: 1fr;
+@media (max-width: 768px) {
+  .heroBanner {
+    padding: 50px 20px 60px;
   }
   .heroTitle {
-    font-size: 32px;
+    font-size: 34px;
+  }
+  .openingsSection {
+    padding: 50px 16px 60px;
+  }
+  .mainTitle {
+    font-size: 28px;
+    margin-bottom: 35px;
+  }
+  .formBanner {
+    padding: 50px 16px;
   }
   .formLeftTitle {
     font-size: 28px;
   }
   .formCard {
-    padding: 24px 18px;
+    padding: 28px 20px;
   }
   .formGridTwoCol {
     grid-template-columns: 1fr;
     gap: 0;
+  }
+  .inputField,
+  .selectField,
+  .textareaField {
+    font-size: 16px; /* Prevents auto-zoom on mobile iOS Safari */
+    padding: 12px 14px;
+  }
+  .submitBtn {
+    padding: 14px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 650px) {
+  .jobsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroTitle {
+    font-size: 28px;
+  }
+  .formLeftTitle {
+    font-size: 24px;
+  }
+  .formCard {
+    padding: 20px 14px;
+  }
+  .contactsRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .contactBadge {
+    justify-content: center;
   }
 }

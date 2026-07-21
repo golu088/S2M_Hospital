@@ -1,0 +1,53 @@
+{
+  "phone": "+91 7705077053",
+  "email": "info@s2mhospital.com",
+  "location": "Ayodhya–Gonda Road",
+
+  "socialMedia": [
+    {
+      "icon": "/header/map.png",
+      "value": "https://maps.google.com/?q=S2M+Hospital+Gonda",
+      "label": "Map",
+      "level": "Map",
+      "status": true,
+      "isshowlabel": true,
+      "tooltip": "View S2M Hospital on Google Map"
+    },
+    {
+      "icon": "/header/facebook.png",
+      "value": "https://facebook.com",
+      "label": "Facebook",
+      "level": "Facebook",
+      "status": true,
+      "isshowlabel": true,
+      "tooltip": "Follow S2M Hospital on Facebook"
+    },
+    {
+      "icon": "/header/instagram.jpg",
+      "value": "https://instagram.com",
+      "label": "Instagram",
+      "level": "Instagram",
+      "status": true,
+      "isshowlabel": true,
+      "tooltip": "Follow S2M Hospital on Instagram"
+    },
+    {
+      "icon": "/header/youtube.png",
+      "value": "https://youtube.com",
+      "label": "Youtube",
+      "level": "Youtube",
+      "status": true,
+      "isshowlabel": true,
+      "tooltip": "Watch S2M Hospital channel on Youtube"
+    },
+    {
+      "icon": "/header/linkedin.png",
+      "value": "https://linkedin.com",
+      "label": "LinkedIn",
+      "level": "LinkedIn",
+      "status": true,
+      "isshowlabel": true,
+      "tooltip": "Connect with S2M Hospital on LinkedIn"
+    }
+  ]
+}

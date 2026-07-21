@@ -1,122 +1,162 @@
 .servicesSection {
-  padding: 80px 45px 100px;
-  background-color: #ffffff;
+  background-color: #f8fafc;
+  padding: 80px 45px;
   position: relative;
+  overflow: hidden;
 }
 
 .sectionHeader {
   text-align: center;
-  margin-bottom: 50px;
+  margin-bottom: 45px;
 }
 
 .mainTitle {
   font-size: 38px;
   font-weight: 800;
   color: #0b4c7d;
-  letter-spacing: -0.5px;
+  margin-bottom: 12px;
 }
 
 .highlightText {
   color: #ad005a;
 }
 
-/* CARDS GRID MATCHING SCREENSHOT */
-.servicesGrid {
-  max-width: 1180px;
+.subTitle {
+  font-size: 16px;
+  color: #475569;
+  max-width: 650px;
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 32px;
+}
+
+.carouselWrapper {
+  position: relative;
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+.servicesScrollContainer {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 15px 10px 25px;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+  width: 100%;
+}
+
+.servicesScrollContainer::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
 }
 
 .serviceCard {
+  flex: 0 0 340px;
   background: #ffffff;
-  border-radius: 16px;
+  border-radius: 18px;
   overflow: hidden;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
-  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
   display: flex;
   flex-direction: column;
-  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease;
 }
 
 .serviceCard:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 18px 40px rgba(11, 76, 125, 0.14);
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(173, 0, 90, 0.15);
+  border-color: rgba(173, 0, 90, 0.25);
 }
 
 .imageWrapper {
+  position: relative;
   width: 100%;
   height: 210px;
-  position: relative;
   overflow: hidden;
 }
 
 .cardImg {
-  width: 100%;
-  height: 100%;
   object-fit: cover;
-  display: block;
   transition: transform 0.4s ease;
 }
 
 .serviceCard:hover .cardImg {
-  transform: scale(1.04);
+  transform: scale(1.05);
 }
 
 .cardBody {
-  padding: 26px 22px 32px;
-  text-align: center;
+  padding: 22px;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
 }
 
 .cardTitle {
-  font-size: 21px;
+  font-size: 20px;
   font-weight: 700;
-  color: #ad005a;
-  margin-bottom: 14px;
+  color: #0b4c7d;
+  margin-bottom: 10px;
 }
 
 .cardDesc {
-  font-size: 15px;
-  line-height: 1.65;
+  font-size: 14.5px;
+  line-height: 1.6;
   color: #475569;
 }
 
-/* RESPONSIVE */
-@media (max-width: 1024px) {
-  .servicesGrid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-  }
-
-  .imageWrapper {
-    height: 170px;
-  }
-
-  .cardTitle {
-    font-size: 18px;
-  }
-
-  .cardDesc {
-    font-size: 14px;
-  }
+/* SIDEBAR ARROW NAV BUTTONS */
+.navBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #0b4c7d;
+  border: 2px solid #0b4c7d;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
 }
 
-@media (max-width: 850px) {
-  .servicesGrid {
-    grid-template-columns: 1fr;
-    gap: 28px;
-    max-width: 450px;
-  }
+.prevBtn {
+  left: -20px;
+}
 
-  .imageWrapper {
-    height: 220px;
-  }
+.nextBtn {
+  right: -20px;
+}
 
+.navBtn:hover {
+  background: #ad005a;
+  color: #ffffff;
+  border-color: #ad005a;
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 8px 22px rgba(173, 0, 90, 0.35);
+}
+
+@media (max-width: 768px) {
+  .servicesSection {
+    padding: 50px 20px;
+  }
   .mainTitle {
-    font-size: 30px;
+    font-size: 28px;
+  }
+  .serviceCard {
+    flex: 0 0 280px;
+  }
+  .prevBtn {
+    left: 2px;
+  }
+  .nextBtn {
+    right: 2px;
   }
 }

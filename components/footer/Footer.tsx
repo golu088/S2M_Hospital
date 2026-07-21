@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import initialTopbar from "@/public/data/topbar.json";
 import styles from "./footer.module.css";
 
 export default function Footer() {
@@ -10,8 +11,8 @@ export default function Footer() {
         <div className={styles.brandCol}>
           <Link href="/" className={styles.logoBox}>
             <Image
-              src="/header/Srijan_Logo.jpg"
-              alt="Srijan Eye & Mother Care Logo"
+              src="/header/s2micon.png"
+              alt="S2M Hospital Logo"
               width={170}
               height={55}
               className={styles.footerLogoImg}
@@ -22,42 +23,27 @@ export default function Footer() {
             Gorakhpur.
           </p>
           <div className={styles.socialIcons}>
-            <a href="#" className={styles.socialCircle} aria-label="Facebook">
-              <Image
-                src="/header/facebook.png"
-                alt="Facebook"
-                width={20}
-                height={20}
-                style={{ objectFit: "contain" }}
-              />
-            </a>
-            <a href="#" className={styles.socialCircle} aria-label="Instagram">
-              <Image
-                src="/header/instagram.jpg"
-                alt="Instagram"
-                width={20}
-                height={20}
-                style={{ borderRadius: "50%", objectFit: "cover" }}
-              />
-            </a>
-            <a href="#" className={styles.socialCircle} aria-label="YouTube">
-              <Image
-                src="/header/youtube.png"
-                alt="YouTube"
-                width={20}
-                height={20}
-                style={{ objectFit: "contain" }}
-              />
-            </a>
-            <a href="#" className={styles.socialCircle} aria-label="Location Map">
-              <Image
-                src="/header/google.png"
-                alt="Location"
-                width={20}
-                height={20}
-                style={{ borderRadius: "50%", objectFit: "contain" }}
-              />
-            </a>
+            {initialTopbar.socialMedia
+              ?.filter((item) => item.status !== false)
+              .map((item, idx) => (
+                <a
+                  key={idx}
+                  href={item.value || "#"}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.socialCircle}
+                  aria-label={item.label || item.level}
+                  title={item.tooltip || item.label || item.level}
+                >
+                  <Image
+                    src={item.icon}
+                    alt={item.label || item.level || "Social Icon"}
+                    width={20}
+                    height={20}
+                    style={{ borderRadius: "50%", objectFit: "cover" }}
+                  />
+                </a>
+              ))}
           </div>
         </div>
 
@@ -66,32 +52,32 @@ export default function Footer() {
           <h3 className={styles.colTitle}>Quick Links</h3>
           <ul className={styles.linkList}>
             <li className={styles.linkItem}>
-              <Link href="/#about">
+              <Link href="/about" prefetch={false}>
                 <span className={styles.arrowIcon}>▸</span> About Us
               </Link>
             </li>
             <li className={styles.linkItem}>
-              <Link href="/#doctors">
+              <Link href="/#doctors" prefetch={false}>
                 <span className={styles.arrowIcon}>▸</span> Doctors
               </Link>
             </li>
             <li className={styles.linkItem}>
-              <Link href="/gallery">
+              <Link href="/gallery" prefetch={false}>
                 <span className={styles.arrowIcon}>▸</span> Gallery
               </Link>
             </li>
             <li className={styles.linkItem}>
-              <Link href="/blog">
+              <Link href="/blog" prefetch={false}>
                 <span className={styles.arrowIcon}>▸</span> Blogs
               </Link>
             </li>
             <li className={styles.linkItem}>
-              <Link href="/careers">
+              <Link href="/careers" prefetch={false}>
                 <span className={styles.arrowIcon}>▸</span> Careers
               </Link>
             </li>
             <li className={styles.linkItem}>
-              <Link href="/contact">
+              <Link href="/contact" prefetch={false}>
                 <span className={styles.arrowIcon}>▸</span> Contact Us
               </Link>
             </li>
@@ -103,17 +89,17 @@ export default function Footer() {
           <h3 className={styles.colTitle}>Our Services</h3>
           <ul className={styles.linkList}>
             <li className={styles.linkItem}>
-              <Link href="/departments">
+              <Link href="/departments" prefetch={false}>
                 <span className={styles.arrowIcon}>▸</span> Mother Care Services
               </Link>
             </li>
             <li className={styles.linkItem}>
-              <Link href="/departments">
+              <Link href="/departments" prefetch={false}>
                 <span className={styles.arrowIcon}>▸</span> Eye Care Services
               </Link>
             </li>
             <li className={styles.linkItem}>
-              <Link href="/departments">
+              <Link href="/departments" prefetch={false}>
                 <span className={styles.arrowIcon}>▸</span> General Surgery
               </Link>
             </li>
@@ -127,7 +113,7 @@ export default function Footer() {
             <div className={styles.contactItem}>
               <span className={styles.contactIcon}>📍</span>
               <div>
-                <strong>S2M Hospital / Srijan Care</strong>
+                <strong>S2M Hospital</strong>
                 <br />
                 Opposite Parag Dairy, Gonda Ayodhya Road, Ummedjyot, Gonda 271123
               </div>
@@ -149,18 +135,8 @@ export default function Footer() {
       {/* Bottom Copyright Strip */}
       <div className={styles.bottomStrip}>
         <p className={styles.copyrightText}>
-          © 2026 Srijan Eye & Mother Care. All Rights Reserved.
+          © 2026 S2M Hospital. All Rights Reserved.
         </p>
-        <div className={styles.poweredByBlock}>
-          <span className={styles.poweredByText}>Powered By</span>
-          <Image
-            src="/header/Whitecoats-Logo-2-1.png"
-            alt="WhiteCoats"
-            width={200}
-            height={55}
-            className={styles.whitecoatsLogoImg}
-          />
-        </div>
       </div>
     </footer>
   );

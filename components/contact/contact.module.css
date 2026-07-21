@@ -203,16 +203,73 @@
   transform: scale(0.99);
 }
 
-/* RESPONSIVE */
-@media (max-width: 900px) {
+/* RESPONSIVE DESIGN - LAPTOP, TABLET & MOBILE */
+@media (max-width: 1024px) {
+  .contactContainer {
+    padding: 40px 24px 70px;
+  }
+  .topGrid {
+    gap: 24px;
+  }
+  .infoCard {
+    padding: 32px 28px;
+  }
+  .formCard {
+    padding: 36px 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contactContainer {
+    padding: 30px 16px 50px;
+  }
   .topGrid {
     grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .mapWrapper {
+    height: 300px;
+  }
+  .infoCard {
+    min-height: auto;
+    padding: 28px 20px;
+  }
+  .formTitle {
+    font-size: 22px;
+  }
+  .formCard {
+    padding: 28px 18px;
   }
   .formGridTwoCol {
     grid-template-columns: 1fr;
     gap: 0;
   }
+  .inputField,
+  .textareaField {
+    font-size: 16px; /* Prevents auto-zoom on mobile iOS Safari */
+    padding: 12px 14px;
+  }
+  .captchaBox {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 16px;
+  }
+  .submitBtn {
+    padding: 14px;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contactContainer {
+    padding: 20px 12px 40px;
+  }
   .formCard {
-    padding: 30px 20px;
+    padding: 20px 14px;
+  }
+  .captchaBox {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
   }
 }

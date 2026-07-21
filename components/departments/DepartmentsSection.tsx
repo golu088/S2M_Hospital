@@ -1,9 +1,34 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import axios from "axios";
+import initialDepartments from "@/public/data/departments.json";
 import styles from "./departments.module.css";
-import departmentsData from "@/data/departments.json";
+
+interface Department {
+  id: string;
+  title: string;
+  icon?: string;
+  desc: string;
+  image: string;
+}
 
 export default function DepartmentsSection() {
+  const [departmentsData, setDepartmentsData] = useState<Department[]>(initialDepartments);
+
+  useEffect(() => {
+    axios
+      .get<Department[]>("/data/departments.json")
+      .then((res) => {
+        if (res.data && Array.isArray(res.data)) {
+          setDepartmentsData(res.data);
+        }
+      })
+      .catch((err) => console.error("Error fetching departments data via axios:", err));
+  }, []);
+
   return (
     <div className={styles.departmentsContainer}>
       {/* Hero Banner */}
@@ -27,8 +52,8 @@ export default function DepartmentsSection() {
                 <Image
                   src={dept.image}
                   alt={dept.title}
-                  width={400}
-                  height={200}
+                  fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 400px"
                   className={styles.cardImg}
                 />
               </div>

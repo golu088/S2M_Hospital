@@ -2,6 +2,7 @@
   padding: 85px 45px 105px;
   background: linear-gradient(135deg, #fdf2f8 0%, #ffffff 50%, #f1f5f9 100%);
   position: relative;
+  overflow: hidden;
 }
 
 .headerGroup {
@@ -37,7 +38,7 @@
   max-width: 1200px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 320px 1fr;
+  grid-template-columns: 310px 1fr;
   gap: 32px;
   align-items: center;
 }
@@ -95,12 +96,28 @@
   background: #1d4ed8;
 }
 
-/* REVIEWS SLIDER */
+/* SLIDER WRAPPER & CARDS */
+.sliderWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
 .reviewsSlider {
   display: flex;
-  gap: 20px;
-  overflow: hidden;
-  position: relative;
+  align-items: stretch;
+  gap: 22px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 12px 6px;
+  width: 100%;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+
+.reviewsSlider::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
 }
 
 .reviewCard {
@@ -109,10 +126,16 @@
   padding: 24px 22px;
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
   border: 1px solid #e2e8f0;
-  flex: 1;
-  min-width: 250px;
+  flex: 0 0 300px;
   display: flex;
   flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.reviewCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(11, 76, 125, 0.1);
+  border-color: rgba(11, 76, 125, 0.2);
 }
 
 .patientHeader {
@@ -153,6 +176,43 @@
   margin-top: 10px;
 }
 
+/* SIDEBAR ARROW NAV BUTTONS */
+.navBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #0b4c7d;
+  border: 2px solid #0b4c7d;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  transition: all 0.25s ease;
+}
+
+.prevBtn {
+  left: -20px;
+}
+
+.nextBtn {
+  right: -20px;
+}
+
+.navBtn:hover {
+  background: #0b4c7d;
+  color: #ffffff;
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 8px 20px rgba(11, 76, 125, 0.35);
+}
+
 @media (max-width: 1024px) {
   .contentRow {
     grid-template-columns: 1fr;
@@ -167,7 +227,13 @@
   .mainTitle {
     font-size: 24px;
   }
-  .reviewsSlider {
-    flex-direction: column;
+  .reviewCard {
+    flex: 0 0 82vw;
+  }
+  .prevBtn {
+    left: 2px;
+  }
+  .nextBtn {
+    right: 2px;
   }
 }

@@ -12,21 +12,51 @@ export default function ContactSection() {
     isCaptchaVerified: false,
   });
 
+  const [loading, setLoading] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [errorMessage, setErrorMessage] = useState("");
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => {
-      setSubmitted(false);
-      setFormData({
-        firstName: "",
-        phone: "",
-        email: "",
-        message: "",
-        isCaptchaVerified: false,
+    setLoading(true);
+    setErrorMessage("");
+
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          name: formData.firstName,
+          phone: formData.phone,
+          email: formData.email,
+          message: formData.message,
+          type: "contact",
+        }),
       });
-    }, 4000);
+
+      const data = await res.json();
+
+      if (res.ok) {
+        setSubmitted(true);
+        setFormData({
+          firstName: "",
+          phone: "",
+          email: "",
+          message: "",
+          isCaptchaVerified: false,
+        });
+        setTimeout(() => {
+          setSubmitted(false);
+        }, 5000);
+      } else {
+        setErrorMessage(data.error || "Failed to send. Please try again.");
+      }
+    } catch (err) {
+      console.error("Submit error:", err);
+      setErrorMessage("Network error. Please try again or call us.");
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -90,11 +120,25 @@ export default function ContactSection() {
               marginTop: "20px",
             }}
           >
-            ✓ Thank you! Your message has been sent successfully. We will get
-            back to you shortly.
+            ✓ Thank you! Your message has been sent to S2M Hospital administration via email.
           </div>
         ) : (
           <form onSubmit={handleSubmit} style={{ marginTop: "24px" }}>
+            {errorMessage && (
+              <div
+                style={{
+                  padding: "12px",
+                  backgroundColor: "#fee2e2",
+                  color: "#991b1b",
+                  borderRadius: "6px",
+                  marginBottom: "16px",
+                  fontSize: "14px",
+                }}
+              >
+                ⚠️ {errorMessage}
+              </div>
+            )}
+
             <div className={styles.formGridTwoCol}>
               <div className={styles.formGroup}>
                 <label className={styles.formLabel}>First Name</label>
@@ -167,7 +211,7 @@ export default function ContactSection() {
                   }
                   required
                 />
-                I'm not a robot
+                I&apos;m not a robot
               </label>
               <div className={styles.captchaIcon}>
                 <svg viewBox="0 0 24 24" width="22" height="22" fill="#387b9f">
@@ -177,8 +221,8 @@ export default function ContactSection() {
               </div>
             </div>
 
-            <button type="submit" className={styles.submitBtn}>
-              Submit
+            <button type="submit" className={styles.submitBtn} disabled={loading}>
+              {loading ? "Sending Email..." : "Submit"}
             </button>
           </form>
         )}

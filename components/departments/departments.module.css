@@ -130,6 +130,12 @@
 
 /* RESPONSIVE */
 @media (max-width: 1024px) {
+  .heroBanner {
+    padding: 45px 24px;
+  }
+  .mainWrapper {
+    padding: 50px 24px 75px;
+  }
   .departmentsGrid {
     grid-template-columns: repeat(2, 1fr);
     gap: 24px;
@@ -137,15 +143,27 @@
 }
 
 @media (max-width: 650px) {
+  .heroBanner {
+    padding: 35px 16px;
+  }
+  .mainWrapper {
+    padding: 35px 16px 50px;
+  }
   .departmentsGrid {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 20px;
+  }
+  .imageWrapper {
+    height: 200px;
   }
   .heroContent {
     align-items: center;
     text-align: center;
   }
   .heroTitle {
-    font-size: 28px;
+    font-size: 26px;
+  }
+  .cardTitle {
+    font-size: 18px;
   }
 }

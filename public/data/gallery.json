@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "title": "Reception",
+    "image": "/Gallery/reception.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Patient Treatment",
+    "image": "/Gallery/patient-treatment.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Private Ward",
+    "image": "/Gallery/private-ward.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Ayushman Department",
+    "image": "/Gallery/ayushman-department.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Conference Hall",
+    "image": "/Gallery/conference-hall.jpg"
+  },
+  {
+    "id": "6",
+    "title": "S2M Hospital Operation Theatre",
+    "image": "/Gallery/operation-theatre.jpg"
+  }
+]

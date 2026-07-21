@@ -2,11 +2,12 @@
   padding: 85px 45px 100px;
   background: linear-gradient(180deg, #fdf2f8 0%, #fff0f5 50%, #ffffff 100%);
   position: relative;
+  overflow: hidden;
 }
 
 .sectionHeader {
   text-align: center;
-  margin-bottom: 50px;
+  margin-bottom: 45px;
 }
 
 .mainTitle {
@@ -20,16 +21,33 @@
   color: #ad005a;
 }
 
-/* CARDS GRID MATCHING SCREENSHOT */
-.doctorsGrid {
-  max-width: 1120px;
+/* CAROUSEL WRAPPER & ROW */
+.carouselWrapper {
+  position: relative;
+  max-width: 1150px;
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
+  display: flex;
+  align-items: center;
+}
+
+.doctorsRow {
+  display: flex;
+  align-items: stretch;
+  gap: 28px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 15px 8px;
+  width: 100%;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+
+.doctorsRow::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
 }
 
 .doctorCard {
+  flex: 0 0 340px;
   background: #ffffff;
   border-radius: 16px;
   overflow: hidden;
@@ -102,6 +120,43 @@
   margin-top: 4px;
 }
 
+/* SIDEBAR ARROW NAV BUTTONS */
+.navBtn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #ad005a;
+  border: 2px solid #ad005a;
+  font-size: 19px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  transition: all 0.25s ease;
+}
+
+.prevBtn {
+  left: -22px;
+}
+
+.nextBtn {
+  right: -22px;
+}
+
+.navBtn:hover {
+  background: #ad005a;
+  color: #ffffff;
+  transform: translateY(-50%) scale(1.1);
+  box-shadow: 0 8px 22px rgba(173, 0, 90, 0.35);
+}
+
 /* CAROUSEL DOTS BELOW CARDS */
 .paginationDots {
   display: flex;
@@ -128,31 +183,37 @@
 
 /* RESPONSIVE */
 @media (max-width: 1024px) {
-  .doctorsGrid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+  .doctorsSection {
+    padding: 60px 24px 75px;
   }
-
+  .doctorCard {
+    flex: 0 0 300px;
+  }
   .imageWrapper {
-    height: 240px;
-  }
-
-  .doctorName {
-    font-size: 17px;
+    height: 250px;
   }
 }
 
-@media (max-width: 800px) {
-  .doctorsGrid {
-    grid-template-columns: 1fr;
-    max-width: 420px;
+@media (max-width: 650px) {
+  .doctorsSection {
+    padding: 45px 16px 60px;
   }
-
+  .doctorCard {
+    flex: 0 0 85vw;
+  }
   .imageWrapper {
-    height: 300px;
+    height: 240px;
   }
-
   .mainTitle {
-    font-size: 30px;
+    font-size: 26px;
+  }
+  .doctorName {
+    font-size: 18px;
+  }
+  .prevBtn {
+    left: 2px;
+  }
+  .nextBtn {
+    right: 2px;
   }
 }

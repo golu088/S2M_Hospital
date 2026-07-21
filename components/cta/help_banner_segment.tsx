@@ -1,6 +1,6 @@
 import styles from "./cta.module.css";
 
-export default function HelpBanner() {
+export default function HelpBannerSegment() {
   return (
     <section className={styles.helpBanner}>
       <div className={styles.helpContent}>

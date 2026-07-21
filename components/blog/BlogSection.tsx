@@ -1,9 +1,36 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import axios from "axios";
+import initialBlogs from "@/public/data/blogs.json";
 import styles from "./blog.module.css";
-import blogsData from "@/data/blogs.json";
+
+export interface BlogPost {
+  id: string;
+  title: string;
+  desc: string;
+  image: string;
+  date?: string;
+  author?: string;
+  category?: string;
+}
 
 export default function BlogSection() {
+  const [blogsData, setBlogsData] = useState<BlogPost[]>(initialBlogs);
+
+  useEffect(() => {
+    axios
+      .get<BlogPost[]>("/data/blogs.json")
+      .then((res) => {
+        if (res.data && Array.isArray(res.data)) {
+          setBlogsData(res.data);
+        }
+      })
+      .catch((err) => console.error("Error fetching blogs data via axios:", err));
+  }, []);
+
   return (
     <div className={styles.blogContainer}>
       {/* Hero Banner */}
@@ -20,22 +47,25 @@ export default function BlogSection() {
       <div className={styles.mainWrapper}>
         <div className={styles.blogGrid}>
           {blogsData.map((b) => (
-            <div key={b.id} className={styles.blogCard}>
+            <Link
+              key={b.id}
+              href={`/blog/${b.id}`}
+              className={styles.blogCard}
+            >
               <div className={styles.imageWrapper}>
                 <Image
                   src={b.image}
                   alt={b.title}
-                  width={400}
-                  height={220}
+                  fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 400px"
                   className={styles.cardImg}
                 />
               </div>
               <div className={styles.cardBody}>
                 <h3 className={styles.cardTitle}>{b.title}</h3>
                 <p className={styles.cardDesc}>{b.desc}</p>
-                <span className={styles.readMoreLink}>Read Article →</span>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

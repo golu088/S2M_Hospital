@@ -1,10 +1,35 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import axios from "axios";
+import initialCareers from "@/public/data/careers.json";
 import styles from "./career.module.css";
-import careersData from "@/data/careers.json";
+
+interface JobPosition {
+  id: string;
+  title: string;
+  department: string;
+  status: string;
+  type: string;
+  experience: string;
+  description: string;
+  emailSubject: string;
+}
 
 export default function CareerSection() {
+  const [careersData, setCareersData] = useState<JobPosition[]>(initialCareers);
+
+  useEffect(() => {
+    axios
+      .get<JobPosition[]>("/data/careers.json")
+      .then((res) => {
+        if (res.data && Array.isArray(res.data)) {
+          setCareersData(res.data);
+        }
+      })
+      .catch((err) => console.error("Error fetching careers data via axios:", err));
+  }, []);
+
   const [formData, setFormData] = useState({
     fullName: "",
     mobile: "",

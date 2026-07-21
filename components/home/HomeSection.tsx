@@ -1,25 +1,23 @@
-import HeroSection from "./HeroSection";
+import HeroSectionSegment from "./hero_section_segment";
 import AboutSection from "@/components/about/AboutSection";
-import MissionVisionSection from "@/components/about/MissionVisionSection";
+import MissionVisionSegment from "@/components/about/mission_vision_segment";
 import ServicesSection from "@/components/services/ServicesSection";
 import DoctorsSection from "@/components/doctors/DoctorsSection";
-import HelpBanner from "@/components/cta/HelpBanner";
+import HelpBannerSegment from "@/components/cta/help_banner_segment";
 import EmpanelledSection from "@/components/empanelment/EmpanelledSection";
 import TestimonialsSection from "@/components/testimonials/TestimonialsSection";
-import Footer from "@/components/footer/Footer";
 
 export default function HomeSection() {
   return (
     <div className="home-section">
-      <HeroSection />
+      <HeroSectionSegment />
       <AboutSection />
-      <MissionVisionSection />
+      <MissionVisionSegment />
       <ServicesSection />
       <DoctorsSection />
-      <HelpBanner />
+      <HelpBannerSegment />
       <EmpanelledSection />
       <TestimonialsSection />
-      <Footer />
     </div>
   );
 }
