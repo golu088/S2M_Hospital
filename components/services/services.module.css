@@ -145,18 +145,27 @@
 
 @media (max-width: 768px) {
   .servicesSection {
-    padding: 50px 20px;
+    padding: 50px 16px;
   }
   .mainTitle {
     font-size: 28px;
   }
   .serviceCard {
-    flex: 0 0 280px;
+    flex: 0 0 78vw;
   }
   .prevBtn {
     left: 2px;
   }
   .nextBtn {
     right: 2px;
+  }
+  .carouselWrapper {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .serviceCard {
+    flex: 0 0 88vw;
   }
 }

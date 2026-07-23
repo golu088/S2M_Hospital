@@ -1,5 +1,3 @@
-"use client";
-
 import Image from "next/image";
 import AboutTypingSegment from "./about_typing_segment";
 import MissionVisionSegment from "./mission_vision_segment";
