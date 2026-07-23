@@ -65,39 +65,68 @@
 
 .imageWrapper {
   width: 100%;
-  height: 280px;
+  height: 260px;
   position: relative;
   overflow: hidden;
-  background: #f1f5f9;
+  background: #ffffff;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .doctorImg {
   width: 100%;
   height: 100%;
+  max-width: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.4s ease;
+  transition: transform 0.3s ease;
 }
 
 .doctorCard:hover .doctorImg {
-  transform: scale(1.03);
+  transform: scale(1.04);
+}
+
+.nameBanner {
+  background-color: #2b7a8c;
+  padding: 10px 16px;
+  text-align: center;
+  width: 100%;
+}
+
+.doctorName {
+  font-size: 18.5px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
 }
 
 .cardBody {
-  padding: 24px 20px 30px;
-  text-align: center;
+  padding: 20px 22px 28px;
+  text-align: left;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   justify-content: flex-start;
   flex-grow: 1;
 }
 
-.doctorName {
-  font-size: 19.5px;
-  font-weight: 700;
-  color: #ad005a;
-  margin-bottom: 10px;
+.detailsList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.detailItem {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #64748b;
+  font-weight: 500;
 }
 
 .specialty {
@@ -190,7 +219,7 @@
     flex: 0 0 300px;
   }
   .imageWrapper {
-    height: 250px;
+    height: 280px;
   }
 }
 
@@ -202,7 +231,7 @@
     flex: 0 0 85vw;
   }
   .imageWrapper {
-    height: 240px;
+    height: 260px;
   }
   .mainTitle {
     font-size: 26px;

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "1",
+    "status": true,
+    "sequence": 1,
+    "name": "Dr. Anand Pandey",
+    "details": [
+      "MBBS",
+      "MS General Surgery (Gold Medalist)",
+      "FIAGES",
+      "EFIAGES",
+      "FMAS",
+      "Fellowship from Royal college of England"
+    ],
+    "image": "/doctor/avtar_doctor.png"
+  },
+  {
+    "id": "2",
+    "status": true,
+    "sequence": 2,
+    "name": "Dr. B. Mishra",
+    "details": [
+      "MBBS",
+      "MS",
+      "Mch Neurosurgery",
+      "Brain and Spine surgeon",
+      "Worked at RML(Lohia Hospital)- Lucknow",
+      "AIIMS"
+    ],
+    "image": "/doctor/avtar_doctor.png"
+  },
+  {
+    "id": "3",
+    "status": true,
+    "sequence": 3,
+    "name": "Dr. S. Shukla",
+    "details": [
+      "MBBS",
+      "MS Obstetrics and Gynaecologist",
+      "FMAS"
+    ],
+    "image": "/doctor/avtar_doctor.png"
+  },
+  {
+    "id": "4",
+    "status": true,
+    "sequence": 4,
+    "name": "Dr. P. Shukla",
+    "details": [
+      "MBBS",
+      "MD Paediatric",
+      "Fellowship in Neonate"
+    ],
+    "image": "/doctor/avtar_doctor.png"
+  },
+  {
+    "id": "5",
+    "status": true,
+    "sequence": 5,
+    "name": "Dr. A. Singh",
+    "details": [
+      "MBBS",
+      "MS Orthopedic",
+      "Joint Replacement and Spine Surgeon",
+      "Fellowship in ILLIZAROW"
+    ],
+    "image": "/doctor/avtar_doctor.png"
+  },
+  {
+    "id": "6",
+    "status": true,
+    "sequence": 6,
+    "name": "Dr. Faraz Naseem",
+    "details": [
+      "MBBS",
+      "MS",
+      "Mch Urology",
+      "Kidney Transplant surgeon"
+    ],
+    "image": "/doctor/avtar_doctor.png"
+  },
+  {
+    "id": "7",
+    "status": true,
+    "sequence": 7,
+    "name": "Dr. Vibhor Mahendru",
+    "details": [
+      "MBBS",
+      "MS",
+      "Mch Oncology"
+    ],
+    "image": "/doctor/avtar_doctor.png"
+  },
+  {
+    "id": "8",
+    "status": true,
+    "sequence": 8,
+    "name": "Dr. P. Rai",
+    "details": [
+      "MBBS",
+      "MS ENT"
+    ],
+    "image": "/doctor/avtar_doctor.png"
+  },
+  {
+    "id": "9",
+    "status": true,
+    "sequence": 9,
+    "name": "Dr. Nishant Pandey",
+    "details": [
+      "MBBS",
+      "MD Medicine",
+      "Fellowship in 2D Echo",
+      "Fellowship in Cardiac"
+    ],
+    "image": "/doctor/avtar_doctor.png"
+  },
+  {
+    "id": "10",
+    "status": true,
+    "sequence": 10,
+    "name": "Dr. Anurag Mishra",
+    "details": [
+      "MBBS",
+      "MD",
+      "DM in Gastroenterology"
+    ],
+    "image": "/doctor/avtar_doctor.png"
+  },
+  {
+    "id": "11",
+    "status": true,
+    "sequence": 11,
+    "name": "Dr. Sehbaaz",
+    "details": [
+      "MBBS",
+      "MD Anaesthesia"
+    ],
+    "image": "/doctor/avtar_doctor.png"
+  }
+]

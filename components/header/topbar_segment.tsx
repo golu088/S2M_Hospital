@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import axios from "axios";
-import initialTopbar from "@/public/data/topbar.json";
+import initialTopbar from "@/public/content/topbar.json";
 import styles from "./header.module.css";
 
 export interface SocialMediaItem {
@@ -12,7 +12,7 @@ export interface SocialMediaItem {
   label?: string;
   level?: string;
   status: boolean;
-  isshowlabel: boolean;
+  is_show_label: boolean;
   tooltip?: string;
 }
 
@@ -28,7 +28,7 @@ export default function TopBarSegment() {
 
   useEffect(() => {
     axios
-      .get<TopBarData>("/data/topbar.json")
+      .get<TopBarData>("/content/topbar.json")
       .then((res) => {
         if (res.data) {
           setTopbar(res.data);
@@ -87,7 +87,7 @@ export default function TopBarSegment() {
                     style={{ borderRadius: "50%", objectFit: "cover" }}
                   />
                 )}
-                {item.isshowlabel && (
+                {item.is_show_label && (
                   <span className={styles.socialLabelText}>{itemLabel}</span>
                 )}
               </a>

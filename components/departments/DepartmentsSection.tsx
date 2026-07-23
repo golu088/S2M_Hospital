@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import axios from "axios";
-import initialDepartments from "@/public/data/departments.json";
+import initialDepartments from "@/public/content/departments.json";
 import styles from "./departments.module.css";
 
 interface Department {
@@ -13,6 +13,8 @@ interface Department {
   icon?: string;
   desc: string;
   image: string;
+  status?: boolean;
+  sequence?: number;
 }
 
 export default function DepartmentsSection() {
@@ -20,7 +22,7 @@ export default function DepartmentsSection() {
 
   useEffect(() => {
     axios
-      .get<Department[]>("/data/departments.json")
+      .get<Department[]>("/content/departments.json")
       .then((res) => {
         if (res.data && Array.isArray(res.data)) {
           setDepartmentsData(res.data);
@@ -28,6 +30,10 @@ export default function DepartmentsSection() {
       })
       .catch((err) => console.error("Error fetching departments data via axios:", err));
   }, []);
+
+  const processedDepartments = departmentsData
+    .filter((item) => item.status !== false)
+    .sort((a, b) => (Number(a.sequence ?? 0) - Number(b.sequence ?? 0)));
 
   return (
     <div className={styles.departmentsContainer}>
@@ -46,7 +52,7 @@ export default function DepartmentsSection() {
       {/* Main Grid */}
       <div className={styles.mainWrapper}>
         <div className={styles.departmentsGrid}>
-          {departmentsData.map((dept) => (
+          {processedDepartments.map((dept) => (
             <div key={dept.id} className={styles.departmentCard}>
               <div className={styles.imageWrapper}>
                 <Image

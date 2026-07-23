@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import blogsData from "@/public/data/blogs.json";
+import blogsData from "@/public/content/blogs.json";
 import styles from "./blog.module.css";
 
 interface BlogDetailSegmentProps {
@@ -55,18 +55,6 @@ export default function BlogDetailSegment({ id }: BlogDetailSegmentProps) {
                 </p>
               </div>
 
-              <div className={styles.ctaBox}>
-                <h4>Book a Consultation at S2M Hospital</h4>
-                <p>Our team of experienced doctors and specialists is here to answer your questions and provide compassionate medical care.</p>
-                <div className={styles.ctaButtons}>
-                  <Link href="/contact" className={styles.contactDocBtn}>
-                    Schedule Appointment
-                  </Link>
-                  <Link href="/blog" className={styles.fullPageBtn}>
-                    ← Back to All Articles
-                  </Link>
-                </div>
-              </div>
             </div>
           </article>
 

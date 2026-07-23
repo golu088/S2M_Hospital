@@ -3,16 +3,19 @@
 import { useEffect, useState, useRef } from "react";
 import Image from "next/image";
 import axios from "axios";
-import initialDoctors from "@/public/data/doctors.json";
+import initialDoctors from "@/public/content/doctors.json";
 import styles from "./doctors.module.css";
 
 interface Doctor {
   id: string;
   name: string;
-  specialty: string;
-  qualification: string;
+  specialty?: string;
+  qualification?: string;
   designation?: string;
+  details?: string[];
   image: string;
+  status?: boolean;
+  sequence?: number;
 }
 
 export default function DoctorsSection() {
@@ -21,7 +24,7 @@ export default function DoctorsSection() {
 
   useEffect(() => {
     axios
-      .get<Doctor[]>("/data/doctors.json")
+      .get<Doctor[]>("/content/doctors.json")
       .then((res) => {
         if (res.data && Array.isArray(res.data)) {
           setDoctorsData(res.data);
@@ -29,6 +32,10 @@ export default function DoctorsSection() {
       })
       .catch((err) => console.error("Error fetching doctors data via axios:", err));
   }, []);
+
+  const processedDoctors = doctorsData
+    .filter((item) => item.status !== false)
+    .sort((a, b) => (Number(a.sequence ?? 0) - Number(b.sequence ?? 0)));
 
   const scrollLeft = () => {
     if (scrollRef.current) {
@@ -63,7 +70,7 @@ export default function DoctorsSection() {
 
         {/* Scrollable Cards Container */}
         <div className={styles.doctorsRow} ref={scrollRef}>
-          {doctorsData.map((doc) => (
+          {processedDoctors.map((doc) => (
             <div key={doc.id} className={styles.doctorCard}>
               <div className={styles.imageWrapper}>
                 <Image
@@ -74,12 +81,24 @@ export default function DoctorsSection() {
                   className={styles.doctorImg}
                 />
               </div>
-              <div className={styles.cardBody}>
+              <div className={styles.nameBanner}>
                 <h3 className={styles.doctorName}>{doc.name}</h3>
-                <p className={styles.specialty}>{doc.specialty}</p>
-                <p className={styles.qualification}>{doc.qualification}</p>
-                {doc.designation && (
-                  <p className={styles.designation}>{doc.designation}</p>
+              </div>
+              <div className={styles.cardBody}>
+                {doc.details && doc.details.length > 0 ? (
+                  <ul className={styles.detailsList}>
+                    {doc.details.map((item, idx) => (
+                      <li key={idx} className={styles.detailItem}>
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <>
+                    {doc.specialty && <p className={styles.specialty}>{doc.specialty}</p>}
+                    {doc.qualification && <p className={styles.qualification}>{doc.qualification}</p>}
+                    {doc.designation && <p className={styles.designation}>{doc.designation}</p>}
+                  </>
                 )}
               </div>
             </div>

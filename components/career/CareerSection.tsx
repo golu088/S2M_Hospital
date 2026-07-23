@@ -2,18 +2,20 @@
 
 import { useEffect, useState } from "react";
 import axios from "axios";
-import initialCareers from "@/public/data/careers.json";
+import initialCareers from "@/public/content/careers.json";
 import styles from "./career.module.css";
 
 interface JobPosition {
   id: string;
   title: string;
   department: string;
-  status: string;
+  status: boolean | string;
+  sequence?: number;
+  job_status?: string;
   type: string;
   experience: string;
   description: string;
-  emailSubject: string;
+  email_subject: string;
 }
 
 export default function CareerSection() {
@@ -21,7 +23,7 @@ export default function CareerSection() {
 
   useEffect(() => {
     axios
-      .get<JobPosition[]>("/data/careers.json")
+      .get<JobPosition[]>("/content/careers.json")
       .then((res) => {
         if (res.data && Array.isArray(res.data)) {
           setCareersData(res.data);
@@ -29,6 +31,10 @@ export default function CareerSection() {
       })
       .catch((err) => console.error("Error fetching careers data via axios:", err));
   }, []);
+
+  const processedCareers = careersData
+    .filter((item) => item.status !== false)
+    .sort((a, b) => (Number(a.sequence ?? 0) - Number(b.sequence ?? 0)));
 
   const [formData, setFormData] = useState({
     fullName: "",
@@ -77,11 +83,11 @@ export default function CareerSection() {
         </h2>
 
         <div className={styles.jobsGrid}>
-          {careersData.map((job) => (
+          {processedCareers.map((job) => (
             <div key={job.id} className={styles.jobCard}>
               <div className={styles.cardHeaderRow}>
                 <h3 className={styles.jobTitle}>{job.title}</h3>
-                <span className={styles.openBadge}>{job.status}</span>
+                <span className={styles.openBadge}>{job.job_status || "Open"}</span>
               </div>
               <div className={styles.deptText}>{job.department}</div>
 
@@ -100,7 +106,7 @@ export default function CareerSection() {
 
               <a
                 href={`mailto:info@s2mhospital.com?subject=${encodeURIComponent(
-                  job.emailSubject
+                  job.email_subject
                 )}`}
                 className={styles.applyBtn}
               >

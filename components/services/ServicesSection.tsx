@@ -3,7 +3,7 @@
 import { useEffect, useState, useRef } from "react";
 import Image from "next/image";
 import axios from "axios";
-import initialServices from "@/public/data/services.json";
+import initialServices from "@/public/content/services.json";
 import styles from "./services.module.css";
 
 interface Service {
@@ -11,6 +11,8 @@ interface Service {
   title: string;
   desc: string;
   image: string;
+  status?: boolean;
+  sequence?: number;
 }
 
 export default function ServicesSection() {
@@ -19,7 +21,7 @@ export default function ServicesSection() {
 
   useEffect(() => {
     axios
-      .get<Service[]>("/data/services.json")
+      .get<Service[]>("/content/services.json")
       .then((res) => {
         if (res.data && Array.isArray(res.data)) {
           setServicesData(res.data);
@@ -27,6 +29,10 @@ export default function ServicesSection() {
       })
       .catch((err) => console.error("Error fetching services data via axios:", err));
   }, []);
+
+  const processedServices = servicesData
+    .filter((item) => item.status !== false)
+    .sort((a, b) => (Number(a.sequence ?? 0) - Number(b.sequence ?? 0)));
 
   const scrollLeft = () => {
     if (scrollContainerRef.current) {
@@ -63,7 +69,7 @@ export default function ServicesSection() {
 
         {/* Scrollable Services Container */}
         <div className={styles.servicesScrollContainer} ref={scrollContainerRef}>
-          {servicesData.map((srv) => (
+          {processedServices.map((srv) => (
             <div key={srv.id} className={styles.serviceCard}>
               <div className={styles.imageWrapper}>
                 <Image

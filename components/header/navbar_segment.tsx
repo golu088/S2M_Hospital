@@ -23,8 +23,11 @@ export default function NavbarSegment() {
 
   // Close mobile menu on route change
   useEffect(() => {
-    setIsMobileMenuOpen(false);
-  }, [pathname]);
+    if (isMobileMenuOpen) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setIsMobileMenuOpen(false);
+    }
+  }, [pathname, isMobileMenuOpen]);
 
   const toggleMobileMenu = () => {
     setIsMobileMenuOpen((prev) => !prev);
@@ -35,10 +38,10 @@ export default function NavbarSegment() {
       {/* Brand Logo */}
       <Link href="/" className={styles.logoContainer} onClick={() => setIsMobileMenuOpen(false)}>
         <Image
-          src="/header/s2micon.png"
+          src="/header/s2m_logo.png"
           alt="S2M Hospital Logo"
-          width={160}
-          height={60}
+          width={2900}
+          height={290}
           className={styles.logoImage}
           priority
         />

@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import axios from "axios";
-import initialBlogs from "@/public/data/blogs.json";
+import initialBlogs from "@/public/content/blogs.json";
 import styles from "./blog.module.css";
 
 export interface BlogPost {
@@ -12,6 +12,8 @@ export interface BlogPost {
   title: string;
   desc: string;
   image: string;
+  status?: boolean;
+  sequence?: number;
   date?: string;
   author?: string;
   category?: string;
@@ -22,7 +24,7 @@ export default function BlogSection() {
 
   useEffect(() => {
     axios
-      .get<BlogPost[]>("/data/blogs.json")
+      .get<BlogPost[]>("/content/blogs.json")
       .then((res) => {
         if (res.data && Array.isArray(res.data)) {
           setBlogsData(res.data);
@@ -30,6 +32,10 @@ export default function BlogSection() {
       })
       .catch((err) => console.error("Error fetching blogs data via axios:", err));
   }, []);
+
+  const processedBlogs = blogsData
+    .filter((item) => item.status !== false)
+    .sort((a, b) => (a.sequence ?? 0) - (b.sequence ?? 0));
 
   return (
     <div className={styles.blogContainer}>
@@ -39,31 +45,31 @@ export default function BlogSection() {
         <div className={styles.breadcrumb}>
           <Link href="/">Home</Link>
           <span className={styles.crumbSep}>❯</span>
-          <span>Blog</span>
+          <span>Blogs</span>
         </div>
       </div>
 
-      {/* Main Blog Grid */}
+      {/* Main Grid */}
       <div className={styles.mainWrapper}>
         <div className={styles.blogGrid}>
-          {blogsData.map((b) => (
+          {processedBlogs.map((post) => (
             <Link
-              key={b.id}
-              href={`/blog/${b.id}`}
+              key={post.id}
+              href={`/blog/${post.id}`}
               className={styles.blogCard}
             >
               <div className={styles.imageWrapper}>
                 <Image
-                  src={b.image}
-                  alt={b.title}
+                  src={post.image}
+                  alt={post.title}
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 400px"
                   className={styles.cardImg}
                 />
               </div>
               <div className={styles.cardBody}>
-                <h3 className={styles.cardTitle}>{b.title}</h3>
-                <p className={styles.cardDesc}>{b.desc}</p>
+                <h3 className={styles.cardTitle}>{post.title}</h3>
+                <p className={styles.cardDesc}>{post.desc}</p>
               </div>
             </Link>
           ))}

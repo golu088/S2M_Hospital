@@ -1,32 +1,38 @@
 [
   {
     "id": "staff-nurse",
+    "status": true,
+    "sequence": 1,
+    "job_status": "Open",
     "title": "Staff Nurse",
     "department": "Nursing",
-    "status": "Open",
     "type": "Full-time",
     "experience": "1+ year preferred",
     "description": "Patient care, vitals monitoring, ward coordination, medicine assistance, and family communication.",
-    "emailSubject": "Application for Staff Nurse Position"
+    "email_subject": "Application for Staff Nurse Position"
   },
   {
     "id": "reception-executive",
+    "status": true,
+    "sequence": 2,
+    "job_status": "Open",
     "title": "Reception Executive",
     "department": "Front Office",
-    "status": "Open",
     "type": "Full-time",
     "experience": "Hospital front desk experience preferred",
     "description": "Patient registration, appointment coordination, phone handling, billing support, and visitor guidance.",
-    "emailSubject": "Application for Reception Executive Position"
+    "email_subject": "Application for Reception Executive Position"
   },
   {
     "id": "lab-technician",
+    "status": true,
+    "sequence": 3,
+    "job_status": "Open",
     "title": "Lab Technician",
     "department": "Diagnostics",
-    "status": "Open",
     "type": "Full-time",
     "experience": "Relevant qualification required",
     "description": "Sample handling, test coordination, report support, equipment care, and diagnostic workflow assistance.",
-    "emailSubject": "Application for Lab Technician Position"
+    "email_subject": "Application for Lab Technician Position"
   }
 ]

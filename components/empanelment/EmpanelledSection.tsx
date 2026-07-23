@@ -3,13 +3,15 @@
 import { useEffect, useState, useRef } from "react";
 import Image from "next/image";
 import axios from "axios";
-import initialEmpanelled from "@/public/data/empanelled.json";
+import initialEmpanelled from "@/public/content/empanelled.json";
 import styles from "./empanelled.module.css";
 
 interface EmpanelledPartner {
   id: string;
   name: string;
   image: string;
+  status?: boolean;
+  sequence?: number;
 }
 
 export default function EmpanelledSection() {
@@ -18,7 +20,7 @@ export default function EmpanelledSection() {
 
   useEffect(() => {
     axios
-      .get<EmpanelledPartner[]>("/data/empanelled.json")
+      .get<EmpanelledPartner[]>("/content/empanelled.json")
       .then((res) => {
         if (res.data && Array.isArray(res.data)) {
           setEmpanelledData(res.data);
@@ -26,6 +28,10 @@ export default function EmpanelledSection() {
       })
       .catch((err) => console.error("Error fetching empanelled data via axios:", err));
   }, []);
+
+  const processedEmpanelled = empanelledData
+    .filter((item) => item.status !== false)
+    .sort((a, b) => (Number(a.sequence ?? 0) - Number(b.sequence ?? 0)));
 
   const scrollLeft = () => {
     if (scrollRef.current) {
@@ -55,7 +61,7 @@ export default function EmpanelledSection() {
 
         {/* Scrollable Container */}
         <div className={styles.logosRow} ref={scrollRef}>
-          {empanelledData.map((partner) => (
+          {processedEmpanelled.map((partner) => (
             <div key={partner.id} className={styles.logoItem}>
               <Image
                 src={partner.image}

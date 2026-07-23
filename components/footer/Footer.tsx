@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import initialTopbar from "@/public/data/topbar.json";
+import initialTopbar from "@/public/content/topbar.json";
 import styles from "./footer.module.css";
 
 export default function Footer() {
@@ -11,10 +11,10 @@ export default function Footer() {
         <div className={styles.brandCol}>
           <Link href="/" className={styles.logoBox}>
             <Image
-              src="/header/s2micon.png"
+              src="/header/s2m_logo.png"
               alt="S2M Hospital Logo"
-              width={170}
-              height={55}
+              width={3900}
+              height={390}
               className={styles.footerLogoImg}
             />
           </Link>
@@ -135,7 +135,7 @@ export default function Footer() {
       {/* Bottom Copyright Strip */}
       <div className={styles.bottomStrip}>
         <p className={styles.copyrightText}>
-          © 2026 S2M Hospital. All Rights Reserved.
+          Copyright © AcuTech Solutions
         </p>
       </div>
     </footer>

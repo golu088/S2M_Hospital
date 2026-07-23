@@ -1,0 +1,50 @@
+[
+  {
+    "id": "facilities-in-opd",
+    "status": true,
+    "sequence": 1,
+    "title": "Facilities in OPD",
+    "desc": "4 Spacious OPD Chambers, Specialist and Super Specialist Consultants O.P.D.",
+    "image": "/service/OpdFacility.jpg"
+  },
+  {
+    "id": "intensive-care-unit",
+    "status": true,
+    "sequence": 2,
+    "title": "Intensive Care Unit",
+    "desc": "Advanced ventilator for neonate & adult with Bipap and C-pap facility, Infusion pump, 24 Hrs.",
+    "image": "/service/IntensiveCareUnit.jpg"
+  },
+  {
+    "id": "general-facilities",
+    "status": true,
+    "sequence": 3,
+    "title": "General Facilities",
+    "desc": "Fax/PCO, Parking under Security, Ambulance, 24 hours power back-up.",
+    "image": "/service/GeneralFacilities.jpg"
+  },
+  {
+    "id": "operation-theatre",
+    "status": true,
+    "sequence": 4,
+    "title": "Operation Theatre",
+    "desc": "Hydraulic OT Table, Ceiling Mounted Double Dome OT Light, Multipara Monitors.",
+    "image": "/service/OperationTheatre.jpg"
+  },
+  {
+    "id": "prominent-features",
+    "status": true,
+    "sequence": 5,
+    "title": "Prominent Features",
+    "desc": "Registered and recognized by Bihar Health Administration, Recognized centre.",
+    "image": "/service/ProminentFeatures.jpg"
+  },
+  {
+    "id": "emergency-room",
+    "status": true,
+    "sequence": 6,
+    "title": "Emergency Room Equipped With",
+    "desc": "Patient Trolley, Multipara Monitors, Central Oxygen Supply, 4 Casualty.",
+    "image": "/service/EmergencyRoom.jpg"
+  }
+]

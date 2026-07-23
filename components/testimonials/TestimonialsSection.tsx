@@ -19,7 +19,7 @@ export default function TestimonialsSection() {
       rating: 5,
       comment: "Excellent medical service and experience. Must visit for eye and maternal care treatments.",
     },
-    {
+    { 
       name: "Suresh Vishwakarma",
       time: "10 months ago",
       rating: 5,

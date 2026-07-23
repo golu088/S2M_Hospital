@@ -4,13 +4,15 @@ import { useEffect, useState, useCallback } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import axios from "axios";
-import initialGallery from "@/public/data/gallery.json";
+import initialGallery from "@/public/content/gallery.json";
 import styles from "./gallery.module.css";
 
 interface GalleryItem {
   id: string;
   title: string;
   image: string;
+  status?: boolean;
+  sequence?: number;
 }
 
 export default function GallerySection() {
@@ -19,7 +21,7 @@ export default function GallerySection() {
 
   useEffect(() => {
     axios
-      .get<GalleryItem[]>("/data/gallery.json")
+      .get<GalleryItem[]>("/content/gallery.json")
       .then((res) => {
         if (res.data && Array.isArray(res.data)) {
           setGalleryData(res.data);
@@ -27,6 +29,10 @@ export default function GallerySection() {
       })
       .catch((err) => console.error("Error fetching gallery data via axios:", err));
   }, []);
+
+  const processedGallery = galleryData
+    .filter((item) => item.status !== false)
+    .sort((a, b) => (Number(a.sequence ?? 0) - Number(b.sequence ?? 0)));
 
   const openLightbox = (index: number) => {
     setSelectedIndex(index);
@@ -38,15 +44,15 @@ export default function GallerySection() {
 
   const showPrev = useCallback(() => {
     setSelectedIndex((prev) =>
-      prev !== null ? (prev === 0 ? galleryData.length - 1 : prev - 1) : null
+      prev !== null ? (prev === 0 ? processedGallery.length - 1 : prev - 1) : null
     );
-  }, [galleryData.length]);
+  }, [processedGallery.length]);
 
   const showNext = useCallback(() => {
     setSelectedIndex((prev) =>
-      prev !== null ? (prev === galleryData.length - 1 ? 0 : prev + 1) : null
+      prev !== null ? (prev === processedGallery.length - 1 ? 0 : prev + 1) : null
     );
-  }, [galleryData.length]);
+  }, [processedGallery.length]);
 
   // Keyboard navigation for Lightbox
   useEffect(() => {
@@ -76,7 +82,7 @@ export default function GallerySection() {
       {/* Main Gallery Grid */}
       <div className={styles.mainWrapper}>
         <div className={styles.galleryGrid}>
-          {galleryData.map((item, index) => (
+          {processedGallery.map((item, index) => (
             <div
               key={item.id}
               className={styles.galleryCard}
@@ -110,7 +116,7 @@ export default function GallerySection() {
       </div>
 
       {/* Lightbox Modal */}
-      {selectedIndex !== null && galleryData[selectedIndex] && (
+      {selectedIndex !== null && processedGallery[selectedIndex] && (
         <div className={styles.lightboxOverlay} onClick={closeLightbox}>
           <div className={styles.lightboxContent} onClick={(e) => e.stopPropagation()}>
             <button className={styles.closeBtn} onClick={closeLightbox} aria-label="Close Lightbox">
@@ -123,8 +129,8 @@ export default function GallerySection() {
 
             <div className={styles.lightboxMedia}>
               <Image
-                src={galleryData[selectedIndex].image}
-                alt={galleryData[selectedIndex].title}
+                src={processedGallery[selectedIndex].image}
+                alt={processedGallery[selectedIndex].title}
                 width={900}
                 height={600}
                 className={styles.lightboxImg}

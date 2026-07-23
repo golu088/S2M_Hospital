@@ -1,0 +1,128 @@
+[
+  {
+    "id": "general-surgery",
+    "status": true,
+    "sequence": 1,
+    "title": "General Surgery",
+    "icon": "🏥",
+    "desc": "General Surgery is a medical specialty focused on performing surgical procedures to treat a wide range of diseases and conditions. It's often the foundation of surgical care in a hospital and covers both elective (planned) and emergency operations.",
+    "image": "/department/GeneralSurgery.png"
+  },
+  {
+    "id": "laparoscopic-surgery",
+    "status": true,
+    "sequence": 2,
+    "title": "Laparoscopic, Endoscopic, Laser Surgery",
+    "icon": "🩺",
+    "desc": "S2M Hospital is a state-of-the-art healthcare facility dedicated to providing exceptional medical services with a focus on patient-centered care. Equipped with the latest medical technology and staffed by a team of highly skilled professionals, S2M Hospital offers a wide range of services, including emergency care, specialized surgeries, and comprehensive outpatient treatments.",
+    "image": "/department/laparoscopic.png"
+  },
+  {
+    "id": "orthopedic",
+    "status": true,
+    "sequence": 3,
+    "title": "Orthopedic",
+    "icon": "🦴",
+    "desc": "Orthopedic surgery is a specialized branch of medicine focused on diagnosing, treating, and correcting disorders of the musculoskeletal system, which includes bones, joints, ligaments, tendons, and muscles. It is commonly used to address conditions like fractures, arthritis, sports injuries, and spinal disorders.",
+    "image": "/department/Orthopedic.jpg"
+  },
+  {
+    "id": "arthroscopic-replacement",
+    "status": true,
+    "sequence": 4,
+    "title": "Arthroscopic And Replacement Surgery",
+    "icon": "🦴",
+    "desc": "Arthroscopic surgery is a minimally invasive procedure used to diagnose and treat joint problems. Surgeons insert a tiny camera into the joint through a small incision, allowing them to view the joint and perform procedures using specialized tools. Replacement surgery involves removing damaged or diseased parts of a joint and replacing them with artificial components.",
+    "image": "/department/Arthroscopic.png"
+  },
+  {
+    "id": "neurosurgery",
+    "status": true,
+    "sequence": 5,
+    "title": "Neurosurgery",
+    "icon": "🧠",
+    "desc": "Neurosurgery is a highly specialized field of medicine that focuses on the diagnosis and surgical treatment of disorders affecting the brain, spine, and nervous system. Neurosurgeons handle a wide range of conditions, including brain tumors, spinal cord injuries, herniated discs, epilepsy, aneurysms, and nerve compression.",
+    "image": "/department/Neurosurgery.png"
+  },
+  {
+    "id": "gynaecology",
+    "status": true,
+    "sequence": 6,
+    "title": "Obstetrics And Gynaecology",
+    "icon": "🤱",
+    "desc": "Obstetrics and Gynecology (OB-GYN) is a medical specialty that focuses on the health of the female reproductive system and the management of pregnancy and childbirth. Obstetrics deals with prenatal care, labor, delivery, and postnatal care. Gynecology addresses a wide range of women's health issues, including menstrual disorders, fertility problems, and contraception.",
+    "image": "/department/Gynaecology.jpg"
+  },
+  {
+    "id": "urology",
+    "status": true,
+    "sequence": 7,
+    "title": "Urology",
+    "icon": "🩺",
+    "desc": "Urology is a medical specialty that focuses on the diagnosis and treatment of conditions related to the urinary tract in both men and women, as well as the male reproductive system. Urologists manage a wide range of issues such as kidney stones, urinary incontinence, bladder infections, prostate enlargement, male infertility, and cancers of the kidney, bladder, and prostate.",
+    "image": "/department/Urology.jpg"
+  },
+  {
+    "id": "oncology",
+    "status": true,
+    "sequence": 8,
+    "title": "Oncology",
+    "icon": "🧬",
+    "desc": "Oncology is the branch of medicine dedicated to the prevention, diagnosis, and treatment of cancer. Oncologists specialize in managing various types of cancer using approaches like chemotherapy, radiation therapy, immunotherapy, targeted therapy, and surgery. There are three main types of oncologists: medical, surgical, and radiation oncologists.",
+    "image": "/department/Oncology.jpg"
+  },
+  {
+    "id": "anaesthesia",
+    "status": true,
+    "sequence": 9,
+    "title": "Anaesthesia And Intensive Care",
+    "icon": "💉",
+    "desc": "Anesthesia and Intensive Care is a vital medical specialty focused on managing pain, consciousness, and life support during surgeries and critical illnesses. Anesthesiologists are responsible for administering anesthesia to ensure patients are pain-free and stable during surgical procedures. Intensive Care involves the management of patients with life-threatening conditions who require constant monitoring.",
+    "image": "/department/Anaesthesia.jpg"
+  },
+  {
+    "id": "plastic-cosmetic-surgery",
+    "status": true,
+    "sequence": 10,
+    "title": "Plastic And Cosmetic Surgery",
+    "icon": "🩺",
+    "desc": "Plastic and Cosmetic Surgery is a specialized field focused on enhancing appearance and restoring form and function. Plastic surgery includes both reconstructive procedures and cosmetic procedures aimed purely at improving aesthetics. Cosmetic surgery involves procedures like facelifts, rhinoplasty, liposuction, and breast augmentation.",
+    "image": "/department/PlasticSurgery.jpg"
+  },
+  {
+    "id": "ent",
+    "status": true,
+    "sequence": 11,
+    "title": "ENT",
+    "icon": "👂",
+    "desc": "ENT, or Otolaryngology, is a medical specialty focused on the diagnosis and treatment of disorders related to the ear, nose, throat, head, and neck. ENT specialists treat a wide range of conditions, including ear infections, hearing loss, sinus problems, tonsillitis, voice disorders, and sleep apnea. They also manage head and neck cancers and perform surgeries such as tonsillectomies and cochlear implants.",
+    "image": "/department/ENT.webp"
+  },
+  {
+    "id": "general-medicine",
+    "status": true,
+    "sequence": 12,
+    "title": "General Medicine",
+    "icon": "💊",
+    "desc": "General Medicine, also known as Internal Medicine, is a broad medical specialty that focuses on the prevention, diagnosis, and treatment of a wide range of adult health conditions. Physicians in this field manage chronic illnesses like diabetes, hypertension, heart disease, and respiratory conditions, as well as acute medical issues such as infections and fevers.",
+    "image": "/department/GeneralMedicine.jpg"
+  },
+  {
+    "id": "paediatric",
+    "status": true,
+    "sequence": 13,
+    "title": "Paediatric",
+    "icon": "👶",
+    "desc": "Paediatrics is the branch of medicine that focuses on the health and medical care of infants, children, and adolescents, from birth up to 18 years of age. Paediatricians are specially trained to manage a wide range of physical, emotional, and developmental issues in children. They provide preventive care such as vaccinations, monitor growth and development, and treat acute and chronic conditions.",
+    "image": "/department/Paediatric.webp"
+  },
+  {
+    "id": "gastroenterology",
+    "status": true,
+    "sequence": 14,
+    "title": "Gastroenterology",
+    "icon": "🩺",
+    "desc": "Gastroenterology is a medical specialty that focuses on the diagnosis and treatment of diseases affecting the digestive system, including the esophagus, stomach, intestines, liver, pancreas, and gallbladder. Gastroenterologists manage conditions such as acid reflux, ulcers, irritable bowel syndrome (IBS), hepatitis, inflammatory bowel diseases, and colorectal cancer.",
+    "image": "/department/Gastroenterology.jpg"
+  }
+]

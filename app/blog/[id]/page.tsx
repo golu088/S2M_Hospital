@@ -1,5 +1,5 @@
 import BlogDetailSegment from "@/components/blog/blog_detail_segment";
-import blogsData from "@/public/data/blogs.json";
+import blogsData from "@/public/content/blogs.json";
 
 export async function generateStaticParams() {
   return blogsData.map((b) => ({

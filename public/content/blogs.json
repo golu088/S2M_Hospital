@@ -1,72 +1,88 @@
 [
   {
     "id": "1",
-    "title": "Vaginal Discharge: What's Normal & What's Not",
-    "desc": "Learn about vaginal discharge, what's normal, signs of abnormal discharge, causes, and when to see a doctor. Get clear tips for vaginal health.",
-    "image": "/Blog/vaginal-discharge.jpg"
-  },
-  {
-    "id": "2",
+    "status": true,
+    "sequence": 1,
     "title": "Dry Eye Syndrome: Causes, Symptoms & When to See a Doctor",
     "desc": "Learn about Dry Eye Syndrome, its causes, symptoms, risk factors, diagnosis, and when to see a doctor. Get prevention tips and lifestyle advice.",
     "image": "/Blog/dry-eye-syndrome.jpg"
   },
   {
-    "id": "3",
+    "id": "2",
+    "status": true,
+    "sequence": 2,
     "title": "Benefits of HIFEM Technology for Pelvic Health: A Simple Guide",
     "desc": "Discover the benefits of HIFEM technology for pelvic health. Learn how this non-invasive treatment can strengthen your pelvic floor safely and effectively.",
-    "image": "/Blog/vaginal-discharge.jpg"
+    "image": "/Blog/do-you-know-about-the-emcella-chair.jpg"
   },
   {
-    "id": "4",
+    "id": "3",
+    "status": true,
+    "sequence": 3,
     "title": "Do You Know About the Emcella Chair? Benefits, Uses, and What to Expect",
     "desc": "Learn about the Emcella chair, its benefits for urinary incontinence, how it works, and what to expect from this non-invasive pelvic floor treatment.",
     "image": "/Blog/do-you-know-about-the-emcella-chair.jpg"
   },
   {
-    "id": "5",
+    "id": "4",
+    "status": true,
+    "sequence": 4,
     "title": "Open Angle Glaucoma: Causes, Symptoms, Diagnosis, and Treatment – An Overview",
     "desc": "What Is Open Angle Glaucoma? Open angle glaucoma is a common eye disease. It slowly damages the optic nerve, which connects your eye to your brain.",
     "image": "/Blog/open-angle-glaucoma.jpg"
   },
   {
-    "id": "6",
+    "id": "5",
+    "status": true,
+    "sequence": 5,
     "title": "Do You Know About Vision Therapy? Understanding Its Benefits, Process, and Who Needs It",
     "desc": "Introduction Vision therapy is a special program designed to improve how your eyes work together. Many people think glasses or contact lenses are the only way.",
     "image": "/Blog/vision-therapy.jpg"
   },
   {
-    "id": "7",
+    "id": "6",
+    "status": true,
+    "sequence": 6,
     "title": "Allergic Conjunctivitis: Everything You Need to Know",
     "desc": "What Is Allergic Conjunctivitis? Allergic conjunctivitis is a common eye condition. It happens when your eyes react to allergens, like pollen or dust.",
     "image": "/Blog/allergic-conjunctivitis.jpg"
   },
   {
-    "id": "8",
+    "id": "7",
+    "status": true,
+    "sequence": 7,
     "title": "Keratoconus: Symptoms, Causes, Diagnosis, and Treatment",
     "desc": "What is Keratoconus? Keratoconus is an eye condition that affects the cornea, which is the clear front part of your eye. In this condition, the cornea thins.",
     "image": "/Blog/keratoconus.jpg"
   },
   {
-    "id": "9",
+    "id": "8",
+    "status": true,
+    "sequence": 8,
     "title": "8 Common Symptoms of Uterine Fibroids",
     "desc": "Uterine fibroids are non-cancerous growths that form in or on the uterus. Many women have them, but not everyone knows the signs. Recognizing the 8 symptoms.",
     "image": "/Blog/uterine-fibroids.jpg"
   },
   {
-    "id": "10",
+    "id": "9",
+    "status": true,
+    "sequence": 9,
     "title": "Leading Causes of Endometriosis: What You Need to Know",
     "desc": "What is Endometriosis? Endometriosis is a health condition where tissue similar to the lining inside the uterus grows outside it. This tissue can cause pain.",
     "image": "/Blog/endometriosis.jpg"
   },
   {
-    "id": "11",
+    "id": "10",
+    "status": true,
+    "sequence": 10,
     "title": "What Are Refractive Errors? Understanding the Different Types and Their Causes",
     "desc": "What Are Refractive Errors? Many people experience blurry vision at some point. Often, this is due to refractive errors. These are common vision problems.",
     "image": "/Blog/refractive-error.jpg"
   },
   {
-    "id": "12",
+    "id": "11",
+    "status": true,
+    "sequence": 11,
     "title": "What is Astigmatism? Understanding How It Affects Your Vision and How to Treat It",
     "desc": "What is Astigmatism? Many people struggle with clear vision. Astigmatism is a common eye condition that can cause blurry or distorted sight.",
     "image": "/Blog/astigmatism.jpg"
