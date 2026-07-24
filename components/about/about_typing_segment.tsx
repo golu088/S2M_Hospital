@@ -25,7 +25,7 @@ export default function AboutTypingSegment() {
   return (
     <span
       style={{
-        color: "#0b4c7d",
+        color: "#8e004a",
         fontWeight: 600,
         fontSize: "28px",
         display: "inline-block",
