@@ -37,7 +37,7 @@
     "sequence": 5,
     "title": "Prominent Features",
     "desc": "Registered and recognized by Bihar Health Administration, Recognized centre.",
-    "image": "/service/ProminentFeatures.jpg"
+    "image": "/service/ProminentFeature.jpg"
   },
   {
     "id": "emergency-room",
@@ -45,6 +45,6 @@
     "sequence": 6,
     "title": "Emergency Room Equipped With",
     "desc": "Patient Trolley, Multipara Monitors, Central Oxygen Supply, 4 Casualty.",
-    "image": "/service/EmergencyRoom.jpg"
+    "image": "/service/Emergency Room.jpg"
   }
 ]

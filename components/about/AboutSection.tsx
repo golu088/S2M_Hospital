@@ -30,7 +30,8 @@ export default function AboutSection() {
         {/* Left Side Hospital Building Image */}
         <div className={styles.imageWrapper}>
           <Image
-            src="/about/hospital.png"
+            // src="/about/hospital.png"
+            src="/about/hospital.JPG"
             alt="S2M Hospital Building"
             width={420}
             height={490}
